@@ -10,6 +10,8 @@ requires-python = ">=3.13"
 dependencies = [
     "pandas>=3.0.5",
     "pyarrow>=25.0.1",
+    "sqlalchemy>=2.0.52",
+    "tqdm>=4.70.0",
 ]
 
 [project.scripts]
@@ -21,5 +23,6 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "jupyter>=1.1.1",
     "pgcli>=4.5.0",
 ]
